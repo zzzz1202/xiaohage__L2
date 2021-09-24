@@ -1,0 +1,160 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 知识回顾
+  
+  脚标: true
+  
+  内容:
+
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: |
+             ###Part1 如何判断岗位前景
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/QPdJ3zrbfkZEBCFIsodfl.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: 一般来说，只要你了解以下**4个维度**，就能基本判断一个岗位是否值得你从事了。                         
+            对齐: 居左
+        - 换行:            
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/1F1HbDDK_QUFV4LzHwyHA.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/Z2635y5Znd2zuH8K-31Xa.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/EnfdMe9zT8LULvgZbhYTJ.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/xgb46uwFDAk0UyN-NOrDa.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: 当你分析罗列完自身、行业、岗位这3大要素后， 在做求职定位时，**至少要满足2个要素**的交集。              
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/qYlLegfvjou7bsCnJB0vE.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: |
+              ###Part2 2大定位常见问题解析
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/9-AgWxjMVyfGqYHyIwm2B.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: 1）假如你结合自身、行业和岗位这三者的分析后，最终决定要**换行或换岗**，怎么选择？
+            对齐: 居左
+        - 换行:     
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/wtUbze__hfosQpy7mSzvF.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: 2）对于**是否真的转换了行业和岗位**，在职业规划或者职业转型上其实是更广义的。
+            对齐: 居左
+        - 换行:            
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/4mHAd_OdvCpwId7zjhk-U.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: 当你了解这个之后，你会发现你在考虑转行或者转岗的时候，**可能性就会大大提高**。
+            对齐: 居左
+        - 换行:
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: |
+             ###Part3 职业定位的3种情况
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/rQbW5DKt-LtH8hGMP4FwF.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: |
+              ####1）确定岗位，不确定行业
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/OSfYUFG2LZ7aX4YlegtC_.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: |
+              ####2）确定行业，不确定岗位
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/0U0FlZumkDaEagSh858nG.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: |
+              ####3）行业和岗位都不确定
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/_LEvQfVKyo5I1E8bo99mU.JPG
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+

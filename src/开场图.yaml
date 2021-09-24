@@ -1,0 +1,13 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 课前引入
+  
+
+  内容:
+    - 图文:
+        图片: https://static.cleword.cn/uploads/89ffb262/HoVOjC4in9ZzlibxC4y5v.JPG
+        文本: |
+          ###L2 《职业定位（下）》
+          点击屏幕进入下一页
+

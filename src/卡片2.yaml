@@ -1,0 +1,168 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 锦囊2：确定行业，但不确定岗位
+  
+  脚标: true
+  
+  内容:
+        
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: |
+             ###二、确定行业，但不确定岗位             
+            对齐: 居中
+        - 换行:
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/dsa3TDxq-xkr0QWAh_lK1.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: |
+              ####1）步骤1：判断是否为核心岗位
+            对齐: 居左
+        - 换行:
+
+        - 文本:
+            内容: 因为行业确定，我们只需要解决**岗位定位**即可。那么就按照 L2课程中分析岗位的方法，判断你确定的行业里面，哪个岗位是**核心岗位**👇
+            对齐: 居左
+        - 换行:            
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/1F1HbDDK_QUFV4LzHwyHA.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/Z2635y5Znd2zuH8K-31Xa.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/EnfdMe9zT8LULvgZbhYTJ.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/xgb46uwFDAk0UyN-NOrDa.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+
+
+    - 故事:   
+
+        - 文本:
+            内容: |
+              ####2）步骤2：结合自身，确定最终定位
+            对齐: 居左
+        - 换行:      
+
+        - 文本:
+            内容:                   
+                  确定好岗位以后，再结合对自身**性格/价值观/天赋、综合能力、知识技能**等的分析，确定最终的定位。
+            对齐: 居左
+        - 换行:   
+          
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/z7ru6ZXXZnOCkchAcuKrD.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/4xZad4iW_Cbo-BVF3-QT0.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/oSPw7Bk8AWPB9GDKAXDhY.JPG
+            尺寸: 7
+            对齐: 居中
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/ln4zlkzWE7LJ42zWwTmDE.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/KfhNX9czpTxyvAxz8a6bZ.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/Eohp6odLfw_Y4ZTdcmT1z.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: |
+             ###参考案例          
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/ww-KWPU7UE4ChpXzh4p-J.JPG
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: |
+              学员A确定要去**互联网电商行业**，因为通过课程的行业分析方法得知，电商行业和用户行为习惯匹配，大家都已经非常习惯线上购物，发展比较好。但他不确定从事哪个岗位。
+        - 换行:
+        - 换行:
+
+        - 文本:
+            内容: |
+              ####1）步骤1：判断是否为核心岗位
+            对齐: 居左
+        - 换行:
+
+        - 文本:
+            内容: |
+              接下来，他通过关于岗位分析方法得知，电商行业里面**运营岗位**尤为重要，因为如何通过运营电商店铺的增长和用户转化，是决定一个电商店铺能否持续产生收入的关键。
+            对齐: 居左
+        - 换行:
+        - 换行:         
+
+
+        - 文本:
+            内容: |
+              ####2）步骤2：结合自身，确定最终定位
+            对齐: 居左
+        - 换行:
+
+        - 文本:
+            内容: |
+              所以，最后他结合自身性格、价值观和优势等，最终确定了**电商运营岗位**作为职业。
+        - 换行:
+
+
